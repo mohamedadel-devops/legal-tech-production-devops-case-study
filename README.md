@@ -708,3 +708,31 @@ It does not include:
 - Internal access details
 
 The purpose of this repository is to demonstrate DevOps architecture understanding, production infrastructure thinking, and operational decision-making without exposing private information.
+
+---
+
+## About the Author
+
+**Mohamed Adel Asar**  
+DevOps Engineer focused on AWS, Kubernetes, Docker, CI/CD, GitOps, secure cloud architecture, monitoring, and production infrastructure.
+
+I have experience across DevOps engineering, Linux server operations, cloud infrastructure, Kubernetes-based deployments, CI/CD workflows, GitOps practices, private database access, secrets management, and production monitoring.
+
+I am currently open to DevOps, Cloud DevOps, Kubernetes, Platform Engineering, and Cloud Infrastructure opportunities, especially roles based in Saudi Arabia or remote international opportunities.
+
+---
+
+## Important Links
+
+- **LinkedIn:** [Mohamed Adel Asar](https://www.linkedin.com/in/mohamed-adel-907100370/)
+- **GitHub:** [mohamedadel-devops](https://github.com/mohamedadel-devops)
+- **Portfolio:** [devops-eng.info](https://devops-eng.info)
+- **Production DevOps Video Walkthrough:** Coming soon
+- **CV / Resume:** Add resume link here
+
+---
+
+## Contact
+
+For professional opportunities, DevOps roles, relocation opportunities, or project discussions, please reach out through LinkedIn.
+
